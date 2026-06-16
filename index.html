@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiro Jogo da Seleção - Parrilla Morumbi</title>
+    <style>
+        /* Cores temáticas do Brasil */
+        :root {
+            --verde: #009c3b;
+            --amarelo: #ffdf00;
+            --azul: #002776;
+            --branco: #ffffff;
+            --fundo: #f4f4f9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--fundo);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, var(--verde), var(--azul));
+            color: var(--branco);
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 8px solid var(--amarelo);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        header p {
+            margin: 10px 0 0 0;
+            font-size: 1.2rem;
+            color: var(--amarelo);
+            font-weight: bold;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        /* Seção de Texto/Mensagem */
+        .mensagem-amigos {
+            background-color: var(--branco);
+            border-left: 5px solid var(--verde);
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .mensagem-amigos h2 {
+            color: var(--azul);
+            margin-top: 0;
+        }
+
+        .mensagem-amigos p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        /* Mural de Fotos (Grid) */
+        .mural-fotos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        /* Card de cada foto */
+        .foto-card {
+            background-color: var(--branco);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .foto-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        .foto-card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover; /* Faz a foto se ajustar sem distorcer */
+            display: block;
+        }
+
+        /* Estilo para quando o espaço estiver vazio (para novas fotos) */
+        .foto-card.vazio {
+            border: 3px dashed #ccc;
+            background-color: #eaeaea;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 350px;
+            color: #888;
+            font-weight: bold;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .legenda {
+            padding: 15px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--azul);
+            text-align: center;
+            border-top: 1px solid #eee;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--azul);
+            color: var(--branco);
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Rumo ao Hexa! 🇧🇷</h1>
+        <p>Nossa Seleção, Nossa Galera | Parrilla Morumbi</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="mensagem-amigos">
+            <h2>Que estreia, meus amigos! 🍻⚽</h2>
+            <p>
+                Não tem nada melhor do que torcer pelo Brasil cercado de energia boa, risadas e a melhor parceria do mundo! 
+                Esse foi o nosso primeiro jogo da Seleção reunidos no <strong>Parrilla Morumbi</strong>, regado a ótimos drinks, 
+                rostos pintados e aquela vibração que só a nossa galera tem. 
+            </p>
+            <p>
+                Que esse seja o primeiro de muitos episódios rumo ao título. Valeu por cada brinde e por tornarem esse dia inesquecível! 
+                Confira abaixo os nossos melhores momentos (e já vão separando as fotos dos próximos jogos para colocar aqui!).
+            </p>
+        </section>
+
+        <main class="mural-fotos">
+            
+            <div class="foto-card">
+                <img src="WhatsApp Image 2026-06-13 at 18.49.37.jpeg" alt="Torcida animada com pompons">
+                <div class="legenda">Sorriso no rosto e pompom na mão! 🎉</div>
+            </div>
+
+            <div class="foto-card">
+                <img src="WhatsApp Image 2026-06-13 at 16.26.00.jpeg" alt="Galera na mesa do bar">
+                <div class="legenda">Concentração e animação total para a estreia! 🇧🇷</div>
+            </div>
+
+            <div class="foto-card">
+                <img src="WhatsApp Image 2026-06-13 at 16.31.10.jpeg" alt="Selfie casal">
+                <div class="legenda">Parceria na vida e na torcida! 💛</div>
+            </div>
+
+            <div class="foto-card">
+                <img src="WhatsApp Image 2026-06-13 at 16.35.01.jpeg" alt="Pintura caprichada no rosto">
+                <div class="legenda">Aparência oficial de quem acredita no Hexa! 🎨</div>
+            </div>
+
+            <div class="foto-card">
+                <img src="WhatsApp Image 2026-06-13 at 16.45.00.jpeg" alt="Mãe e filho torcendo">
+                <div class="legenda">Passando o amor pela Seleção de geração em geração! ⭐</div>
+            </div>
+
+            <div class="foto-card">
+                <img src="WhatsApp Image 2026-06-13 at 16.48.13.jpeg" alt="Mesa cheia de amigos torcendo">
+                <div class="legenda">Mesa cheia, coração quentinho! A melhor torcida. 🙌</div>
+            </div>
+
+            <div class="foto-card">
+                <img src="WhatsApp Image 2026-06-13 at 16.49.11.jpeg" alt="Casal brindando com drinks">
+                <div class="legenda">Um brinde ao nosso Amor e ao Brasil! 🥂</div>
+            </div>
+
+            <div class="foto-card">
+                <img src="WhatsApp Image 2026-06-13 at 17.11.23.jpeg" alt="Drink de maracujá">
+                <div class="legenda">Para acalmar os nervos durante o jogo! 🍹</div>
+            </div>
+
+            <div class="foto-card">
+                <img src="WhatsApp Image 2026-06-13 at 17.11.28.jpeg" alt="Drink de frutas vermelhas">
+                <div class="legenda">Aprovado pelo controle de qualidade da galera! 🍓</div>
+            </div>
+
+            <div class="foto-card">
+                <img src="WhatsApp Image 2026-06-13 at 17.11.44.jpeg" alt="Torcedora com drink">
+                <div class="legenda">Sorrisão de quem sabe que o gol vem! ⚽</div>
+            </div>
+
+            <div class="foto-card vazio">
+                <span>📷 Espaço reservado para o próximo jogo!</span>
+            </div>
+
+            <div class="foto-card vazio">
+                <span>📷 Espaço reservado para as fotos do Hexa!</span>
+            </div>
+
+            <div class="foto-card vazio">
+                <span>📷 Mais momentos marcantes vindo por aí...</span>
+            </div>
+
+        </main>
+    </div>
+
+    <footer>
+        <p>Criado com ❤️ para a melhor torcida do Parrilla Morumbi © 2026</p>
+    </footer>
+
+</body>
+</html>
